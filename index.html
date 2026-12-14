@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinem Altiner - UX/UI Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pixel Purl';src:local('Pixel Purl'),local('PixelPurl'),local('PixelPurl-Regular'),url('PixelPurl.woff2') format('woff2'),url('PixelPurl.ttf') format('truetype'),url('PixelPurl.otf') format('opentype');font-display:swap}
+:root{--arcade:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',system-ui,sans-serif;--pixel:'Pixel Purl','Pixelify Sans',monospace;--sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Inter',system-ui,sans-serif;color-scheme:light;--bg:#fffdfb;--alt:#f6efe9;--card:#fff;--ink:#231c18;--mute:#6f625a;--line:#e8ddd4;--brown:#7a5a44;--pink:#d9577a;--pinkbg:#fde6ec}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);letter-spacing:-.005em;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15}
+h1,h2,.arc{font-family:var(--arcade);font-weight:700;line-height:1.05;letter-spacing:-.025em}
+h3{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .15s,box-shadow .15s}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--pink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+section{padding:88px 0}
+.alt{background:var(--alt)}
+.sec-title{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.sec-sub{color:var(--mute);margin:0 0 40px;max-width:60ch}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;background:var(--pinkbg);color:var(--pink);font-weight:500}
+html{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAgCAYAAAD9oDOIAAADFklEQVR42qWWTVMUVxSGn3O7Uyk/ZshKd1KG+Yb5UgazsVzHnYqmDKA/QstfkfyJYAqFAVega0gWghqoEqpCyCZLl6RSEZi+x0V3z3S3DQxyV1N95773ue97+vQVVWXh2gO1qhiE26u/CKcc0m5N6fUfvue/nX+wH/dZ39zmzur0qYQNKIhwLncJBJrNCvNjU3pKUQFrEWPIVgvYvX3qlfyphLukai3qeWSH85ivv6JRLdJufZmw0WDZhUf3ufD4RzDC+fwgiHClUf4iYiOSkolCpngZe9ChUS3y4ruHekJSheSSYJ9sNY92PKqloRMRm88ptSdslcxwDoBGtdi3sBHpkcVn/MIQx5CtFbB7B9TLORauPdCTkwaeYv2qAMBaBhpFxHWolYaYHZ3QvtJP8xSN2iFkSt+iqlxtVI4UNn1HqgpG+OZKGe14NMu5Q+vY2NT0xReR4LdIl1o7HtnhHM7ZMzSrBZ5f/ZzYxI4bpZLw+AlLABzD+cIgapVWs8LCWDw8Y9KKP6SLBhc+D4JDlWw1j/f/HvXheK8wIqCelzh6JKBU1F6FDDRLfnerl5kPiNODkqhIgjjcNPI4M5JHraXZrDA3OqmuKojj8OGnmZ6PyVVpmyb+IiLowQEikiBNekfSggRp4P3uxp+oKuK6qCqu76nl4pMJAJ84aoFG0WB3YxtxDBubf9HpeCCCkV7R3H3zVNxDX1MJS0tisOI6AHjWcu/tr6keBZ4aPvw8Ewho4uSaUsOCa5xjGkpYQtZ2fVuZfYlajacuQqY8hHY8aiN52q1JPbr1RaaXny1xZ3Vafmu/8idDK6J2BImnv/s2vtnvc68YX/O/+3pIH8rWCn5TqZVSG7cREcQYcAwrsy+59bp3Qxlfm5bl50t+OMb0Gk0wbMdLJx1fm5aVZ4sszyweejNRq+DZoHEHtPUi4pjgvY83FFE9/rMz15rUG/duhmfriv+79TfqWda3drqWAbh9XbgQuhUO7G7uIEZYf7+NEYkJ9k0KMD82pY2RAuK6vPtjC1Xl7punqXb1LQrQbk3pUWLh+AT2b184K3Z19QAAAABJRU5ErkJggg==") 1 1,auto}
+a,button,.btn,label,input[type=submit]{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAeCAYAAAAo5+5WAAAC40lEQVR42q1WTU9TQRQ9Z9qtLvEPiAuNMUaoG61bhBVp0VYoPwKNPwJt+A1SoOGjceHGrXFFIQKNmkIMuAVWfCzpHBfzOu+jH1rDJJN5L3fenXPPvffMoyT0Gh8fz6plhZQhJjcXiUGGpK5zfWRax+WqJOm4XNXao2n12tttmt5HEkNzBZy8X3FvHAyw6Wc8KVfBVAqQAOh6HJPA0OsiJLmXAUe6N/fJB1wfFTH41+6YBKwGBp7+K0hrARLGELXMrNp1n9+q8L8cA8Dx/DJojD/l6YsxDL15BQCoZUpBXolcvbN5+iaPxgCGAXBXHSfvVrw9W5zA0FwBG6MlJSNI9+tIEIBV2CAKOKJbdNXC6cIqssUJ1DKzAoRc3R1g2mHVMrPaGC0p5JjRJgzXgGMJYMpArRbQsgicopZxPsxGpqQn+THk6ovIFsa9IQ4/wo9hWNsMoBvCWuGkXEWuXsHGaEmGAG69ncbx/DIA4MHdYayPzCipetnCeFgqJLLFCVcxQWcaQ8ha78dIwOnCKpgygISb94dBslN0lJwhal21YK2crgSbTX6rwi8rn0ISSTy8f8clT704gUcKOK6zL58DkgPYTp4EnO02PX837t2GMewqpeHC2DmuahREQud4anuJjf1D32WgS0ZPqVS0ShCLth2F1wor4eLnoSsdCc98stSdiqhJSRWM3CBTW0vc/X4QFwpFvmRUQNRZ38HzeeMAJDvV7fLgt6MkGh7CDvRIPZ8IO1IC0ylYm7jzcvVF7uw1I6i7hN5u9XYKGNrO9vax09jH1PYS0101IlpOSnLMUMmjqEEwlfIBdlCR36rw69pnyMY/ihHpg4mJiK/hnjeIIXHZPAKMCXiO+EgmNTBcNo9itd7V8eTmB35rNON8xvo60TCGsFct7DSaXvT7XP/EeWM/HjoTlAS288aBk1D9q9CDuPjxy1+obX+y8Y5sC1hUuNjvp3B9dEYmoXK9tpPwtwcA/AFJSZieZHyGwgAAAABJRU5ErkJggg==") 8 0,pointer}
+input,textarea{cursor:text}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--arcade);font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--pink)}
+.soc{display:flex;gap:6px;align-items:center}
+.soc a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--ink);text-decoration:none;border:2px solid transparent;transition:color .2s,background-color .2s,border-color .2s}
+.soc a:hover{color:var(--pink);background:var(--pinkbg)}
+.navr{display:flex;align-items:center;gap:18px}
+.navr .burger{order:3}
+@media(max-width:820px){.navr{gap:4px}}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--pink)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer}
+@media(max-width:820px){
+  .burger{display:grid;place-items:center}
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:12px 0;font-size:17px}
+}
+</style>
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="#home">Sinem Altiner<span>.</span></a>
+    <div class="navr">
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Get In Touch</a></li>
+      </ul>
+      <div class="soc"><a href="https://www.instagram.com/sinemaltinerr/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/in/sinemaltiner" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.83-2.84-1.83 0-2.11 1.36-2.11 2.75V21h-4z"/></svg></a></div>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding:40px 0 72px;background:linear-gradient(var(--bg),var(--alt))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;min-height:calc(100vh - 140px)}
+.art{display:grid;place-items:center}
+.pic{position:relative;width:min(100%,520px)}
+.pic::before{content:"";position:absolute;inset:6% 4% 2%;border-radius:50%;background:var(--pinkbg)}
+.pic img{position:relative;display:block;width:100%;height:auto;image-rendering:pixelated}
+.hi{font-size:18px;color:var(--mute);margin:0 0 14px}
+.hero h1{font-family:var(--sans);font-size:clamp(56px,8.2vw,112px);letter-spacing:-.03em;line-height:.95;font-weight:700}
+.roles{font-family:var(--pixel);font-weight:500;letter-spacing:.01em;font-size:clamp(22px,2.6vw,30px);color:var(--brown);margin:14px 0 18px;min-height:1.3em}
+.caret{display:inline-block;width:.45em;height:.85em;background:var(--pink);margin-left:4px;vertical-align:-.06em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{font-size:18px;max-width:34ch;margin:0 0 28px;color:var(--mute)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:8px;text-align:center}.art{order:-1}.lede{margin-inline:auto}.ctas{justify-content:center}.pic{width:min(80%,380px)}}
+</style>
+<header class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <p class="hi">Hi, I'm</p>
+      <h1>SINEM<br>ALTINER</h1>
+      <p class="roles" aria-label="UX/UI Designer, Product Designer, Interaction Designer, UX Researcher, Visual Designer"><span id="typed" aria-hidden="true">UX/UI Designer</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lede">I design clear, human interfaces for apps, services and the spaces around them.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#projects">View My Works</a>
+        <a class="btn" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+    <div class="art"><div class="pic"><img src="sinem.webp" alt="Pixel-art Sinem typing on a laptop" width="473" height="475"></div></div>
+  </div>
+</header>
+
+<style>
+.about .wrap>div{max-width:none}
+.about p{margin:0 0 16px;font-size:17px}
+.points{display:grid;gap:14px;margin:24px 0 28px}
+.point{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px 20px}
+.point h3{font-size:19px;margin-bottom:6px;color:var(--brown)}
+.point p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2 class="sec-title">Hello!</h2>
+      <p>I'm currently studying Interactive Arts &amp; Technology at Simon Fraser University, with a concentration in Designing Interactions. I explore how thoughtful design can make everyday experiences more intuitive, accessible, and meaningful!</p>
+      <p style="color:var(--mute)">I work across research, wireframing, prototyping, and interaction design.</p>
+      <div class="ctas" style="margin-top:28px">
+        <a class="btn solid" href="resume.html">View Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;position:relative;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card .links a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover .links a{text-decoration:underline}
+.card:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--pink)}
+.thumb{aspect-ratio:16/10;display:grid;place-items:center;padding:24px;color:#fff;font-family:var(--arcade);font-weight:700;letter-spacing:-.02em;font-size:clamp(24px,2.6vw,30px);text-align:center;line-height:1.1}
+.thumb.img{padding:0;background:var(--alt);overflow:hidden}
+.thumb.img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.card:hover .thumb.img img{transform:scale(1.03)}
+.body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.links{display:flex;gap:16px;margin-top:6px;font-weight:700;font-size:15px}
+.links a{text-decoration:none;color:var(--pink)}
+.links a:hover{text-decoration:underline}
+</style>
+<section class="alt" id="projects">
+  <div class="wrap">
+    <h2 class="sec-title">Selected Works</h2>
+    <p class="sec-sub">Case studies &amp; team projects</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:56px}}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--pink);border-radius:2px}
+.tl .when{font-size:14px;color:var(--mute)}
+.tl h3{font-size:19px;margin:2px 0 4px}
+.tl p{margin:0;color:var(--mute);font-size:15px}
+.note{font-size:13px;color:var(--mute);margin:-24px 0 24px}
+.stack{display:grid;gap:18px}
+.stack h3{font-size:17px;margin-bottom:10px;color:var(--brown)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:6px 12px;font-size:15px;font-weight:500}
+</style>
+<section id="experience">
+  <div class="wrap two">
+    <div>
+      <h2 class="sec-title">Experience</h2>
+      <p class="sec-sub">Where I've been designing.</p>
+      <ul class="tl" id="tl"></ul>
+    </div>
+    <div>
+      <h2 class="sec-title">Toolkit</h2>
+      <p class="sec-sub">What I design and build with.</p>
+      <div class="stack" id="stack"></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="education">
+  <div class="wrap">
+    <h2 class="sec-title">Education</h2>
+    <p class="sec-sub">Where I learned to design for people.</p>
+    <ul class="tl" style="max-width:720px">
+      <li><span class="when">Expected Spring 2027</span><h3>Simon Fraser University</h3><p>Interactive Arts &amp; Technology (SIAT), Designing Interactions concentration</p></li>
+      <li><span class="when">2021 – 2023</span><h3>Iris Portfolio Studio</h3><p>Developed creative and visual design skills while engaging with other emerging designers.</p></li>
+    </ul>
+  </div>
+</section>
+
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.info{display:grid;gap:18px;margin-top:8px}
+.info b{display:block;font-family:var(--sans);font-size:15px;color:var(--brown);font-weight:700}
+.soc.big{margin-top:8px;gap:10px;flex-wrap:wrap}
+.soc.big a{width:auto;height:44px;padding:0 16px 0 12px;gap:8px;display:inline-flex;border-color:var(--line);background:var(--card);font-weight:600;font-size:15px}
+.soc.big a:hover{border-color:var(--pink)}
+.open{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+form{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:12px}
+textarea{min-height:130px;resize:vertical}
+form .btn{justify-self:start;cursor:pointer;font:inherit;font-weight:700}
+#sent{margin:0;color:var(--pink);font-weight:500;min-height:1.5em}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 class="sec-title">Let's work, get in touch with me!</h2>
+      <div class="info">
+        <div><b>Email</b><a href="mailto:altinerr.sinem@gmail.com" style="color:inherit">altinerr.sinem@gmail.com</a></div>
+        <div><b>Location</b>Vancouver, BC</div>
+        <div><b>Find me on</b>
+          <div class="soc big"><a href="https://www.instagram.com/sinemaltinerr/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.linkedin.com/in/sinemaltiner" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.83-2.84-1.83 0-2.11 1.36-2.11 2.75V21h-4z"/></svg><span>LinkedIn</span></a></div>
+        </div>
+      </div>
+    </div>
+    <form id="form">
+      <label>Name<input id="f-name" required autocomplete="name"></label>
+      <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
+      <label>Subject<input id="f-subj"></label>
+      <label>Message<textarea id="f-msg" required></textarea></label>
+      <button class="btn solid" type="submit">Send Message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 28px;background:var(--alt)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{font-size:18px;margin-bottom:10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--mute);font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:var(--pink)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);font-size:14px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#home">Sinem Altiner<span>.</span></a><p style="color:var(--mute);margin:10px 0 0;max-width:34ch">UX/UI designer making complex things feel simple.</p></div>
+    <div><h3>Navigate</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Get In Touch</a></li></ul></div>
+    <div><h3>What I Do</h3><ul><li>UX Research</li><li>UX/UI Design</li><li>Interaction Design</li><li>Prototyping</li></ul></div>
+    <p class="copy">&copy; 2026 Sinem Altiner</p>
+  </div>
+</footer>
+
+<script>
+{
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); } });
+
+  // Typewriter roles
+  const roles = ['UX/UI Designer', 'Product Designer', 'Interaction Designer', 'UX Researcher', 'Visual Designer'];
+  const typed = document.getElementById('typed');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let r = 0, i = roles[0].length, del = true;
+    const tick = () => {
+      if (del) { i--; typed.textContent = roles[r].slice(0, i);
+        if (i === 0) { del = false; r = (r + 1) % roles.length; return setTimeout(tick, 350); }
+        return setTimeout(tick, 45); }
+      i++; typed.textContent = roles[r].slice(0, i);
+      if (i === roles[r].length) { del = true; return setTimeout(tick, 1700); }
+      setTimeout(tick, 85);
+    };
+    setTimeout(tick, 1700);
+  }
+
+  const tl = [
+    ['Aug 2026 – Present', 'Visual Design Coordinator', 'The Forum · Volunteer'],
+    ['June 2024 – August 2024', 'Social Media & Design Coordinator', 'Designers of OZ · Full-time']
+  ];
+  document.getElementById('tl').innerHTML = tl.map(([w, t, o]) => `<li><span class="when">${w}</span><h3>${t}</h3><p>${o}</p></li>`).join('');
+
+  const stack = [
+    ['Design', ['Figma', 'FigJam', 'Adobe InDesign', 'Canva', 'Procreate']],
+    ['Skills', ['User Research', 'Product Strategy', 'Visual Design', 'Information Mapping', 'Wireframing', 'Community Engagement', 'HTML/CSS', 'Accessibility', 'Prototyping', 'Project Management']]
+  ];
+  document.getElementById('stack').innerHTML = stack.map(([g, items]) => `<div><h3>${g}</h3><div class="chips">${items.map(i => `<span class="chip">${i}</span>`).join('')}</div></div>`).join('');
+
+  const projects = [
+    ['Schedule Planner', 'Citymapper', "A feature that lets Citymapper users plan their day's trips around fixed schedules, not just single routes.", ['UX', 'UX Research', 'Figma'], '#2f6b5e'],
+    ['My Teller', 'TD & other banks', "A financial planning app that forecasts users' future wealth and teaches them about banking and investment options.", ['UI/UX', 'Figma', 'ProtoPie', 'Framer'], '#b0506a'],
+    ['SafeNet', 'Vancouver Aquarium & VAMMR', 'An app that helps fishers avoid at-risk marine mammals by tracking recent sightings and planning safer routes.', ['UI/UX', 'Figma', 'UX Research'], '#3c3355'],
+    ['Eco-Home', 'Mobile App', 'An app that helps households understand and manage their electricity use.', ['UI/UX', 'Figma', 'Human Computer Interaction'], '#6f8a3a']
+  ];
+  const pages = {'Schedule Planner': 'citymapper.html', 'My Teller': 'myteller.html', 'SafeNet': 'vammr.html', 'Eco-Home': 'ecohome.html'};
+  const covers = {'Schedule Planner': 'citymapper-cover.webp', 'My Teller': 'myteller-cover.webp', 'SafeNet': 'vammr-cover.webp', 'Eco-Home': 'ecohome-cover.webp'};
+  document.getElementById('grid').innerHTML = projects.map(([t, c, d, tags, col]) => {
+    const href = pages[t] || '#';
+    return `
+    <article class="card">
+      ${covers[t] ? `<a class="thumb img" href="${href}"><img src="${covers[t]}" alt="${t} screens" loading="lazy"></a>` : `<a class="thumb" href="${href}" style="background:${col};text-decoration:none">${t}</a>`}
+      <div class="body">
+        <div class="meta"><span>${c}</span></div>
+        <h3><a href="${href}" style="text-decoration:none">${t}</a></h3>
+        <p>${d}</p>
+        <div class="chips">${tags.map(g => `<span class="tag">${g}</span>`).join('')}</div>
+        <div class="links"><a href="${href}">View Project Details &rarr;</a></div>
+      </div>
+    </article>`;
+  }).join('');
+
+  document.getElementById('form').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('sent').textContent = "This form isn't connected yet. Please email me at altinerr.sinem@gmail.com for now.";
+  });
+}
+</script>
+</body>
+</html>

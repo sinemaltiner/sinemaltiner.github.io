@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco-Home - Sinem Altiner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pixel Purl';src:local('Pixel Purl'),local('PixelPurl'),local('PixelPurl-Regular'),url('PixelPurl.woff2') format('woff2'),url('PixelPurl.ttf') format('truetype'),url('PixelPurl.otf') format('opentype');font-display:swap}
+:root{--arcade:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',system-ui,sans-serif;--pixel:'Pixel Purl','Pixelify Sans',monospace;--sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Inter',system-ui,sans-serif;color-scheme:light;--bg:#fffdfb;--alt:#f6efe9;--card:#fff;--ink:#231c18;--mute:#6f625a;--line:#e8ddd4;--brown:#7a5a44;--pink:#d9577a;--pinkbg:#fde6ec}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);letter-spacing:-.005em;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15}
+h1,h2,.arc{font-family:var(--arcade);font-weight:700;line-height:1.05;letter-spacing:-.025em}
+h3{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .15s,box-shadow .15s}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--pink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+section{padding:88px 0}
+.alt{background:var(--alt)}
+.sec-title{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.sec-sub{color:var(--mute);margin:0 0 40px;max-width:60ch}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;background:var(--pinkbg);color:var(--pink);font-weight:500}
+html{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAgCAYAAAD9oDOIAAADFklEQVR42qWWTVMUVxSGn3O7Uyk/ZshKd1KG+Yb5UgazsVzHnYqmDKA/QstfkfyJYAqFAVega0gWghqoEqpCyCZLl6RSEZi+x0V3z3S3DQxyV1N95773ue97+vQVVWXh2gO1qhiE26u/CKcc0m5N6fUfvue/nX+wH/dZ39zmzur0qYQNKIhwLncJBJrNCvNjU3pKUQFrEWPIVgvYvX3qlfyphLukai3qeWSH85ivv6JRLdJufZmw0WDZhUf3ufD4RzDC+fwgiHClUf4iYiOSkolCpngZe9ChUS3y4ruHekJSheSSYJ9sNY92PKqloRMRm88ptSdslcxwDoBGtdi3sBHpkcVn/MIQx5CtFbB7B9TLORauPdCTkwaeYv2qAMBaBhpFxHWolYaYHZ3QvtJP8xSN2iFkSt+iqlxtVI4UNn1HqgpG+OZKGe14NMu5Q+vY2NT0xReR4LdIl1o7HtnhHM7ZMzSrBZ5f/ZzYxI4bpZLw+AlLABzD+cIgapVWs8LCWDw8Y9KKP6SLBhc+D4JDlWw1j/f/HvXheK8wIqCelzh6JKBU1F6FDDRLfnerl5kPiNODkqhIgjjcNPI4M5JHraXZrDA3OqmuKojj8OGnmZ6PyVVpmyb+IiLowQEikiBNekfSggRp4P3uxp+oKuK6qCqu76nl4pMJAJ84aoFG0WB3YxtxDBubf9HpeCCCkV7R3H3zVNxDX1MJS0tisOI6AHjWcu/tr6keBZ4aPvw8Ewho4uSaUsOCa5xjGkpYQtZ2fVuZfYlajacuQqY8hHY8aiN52q1JPbr1RaaXny1xZ3Vafmu/8idDK6J2BImnv/s2vtnvc68YX/O/+3pIH8rWCn5TqZVSG7cREcQYcAwrsy+59bp3Qxlfm5bl50t+OMb0Gk0wbMdLJx1fm5aVZ4sszyweejNRq+DZoHEHtPUi4pjgvY83FFE9/rMz15rUG/duhmfriv+79TfqWda3drqWAbh9XbgQuhUO7G7uIEZYf7+NEYkJ9k0KMD82pY2RAuK6vPtjC1Xl7punqXb1LQrQbk3pUWLh+AT2b184K3Z19QAAAABJRU5ErkJggg==") 1 1,auto}
+a,button,.btn,label,input[type=submit]{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAeCAYAAAAo5+5WAAAC40lEQVR42q1WTU9TQRQ9Z9qtLvEPiAuNMUaoG61bhBVp0VYoPwKNPwJt+A1SoOGjceHGrXFFIQKNmkIMuAVWfCzpHBfzOu+jH1rDJJN5L3fenXPPvffMoyT0Gh8fz6plhZQhJjcXiUGGpK5zfWRax+WqJOm4XNXao2n12tttmt5HEkNzBZy8X3FvHAyw6Wc8KVfBVAqQAOh6HJPA0OsiJLmXAUe6N/fJB1wfFTH41+6YBKwGBp7+K0hrARLGELXMrNp1n9+q8L8cA8Dx/DJojD/l6YsxDL15BQCoZUpBXolcvbN5+iaPxgCGAXBXHSfvVrw9W5zA0FwBG6MlJSNI9+tIEIBV2CAKOKJbdNXC6cIqssUJ1DKzAoRc3R1g2mHVMrPaGC0p5JjRJgzXgGMJYMpArRbQsgicopZxPsxGpqQn+THk6ovIFsa9IQ4/wo9hWNsMoBvCWuGkXEWuXsHGaEmGAG69ncbx/DIA4MHdYayPzCipetnCeFgqJLLFCVcxQWcaQ8ha78dIwOnCKpgygISb94dBslN0lJwhal21YK2crgSbTX6rwi8rn0ISSTy8f8clT704gUcKOK6zL58DkgPYTp4EnO02PX837t2GMewqpeHC2DmuahREQud4anuJjf1D32WgS0ZPqVS0ShCLth2F1wor4eLnoSsdCc98stSdiqhJSRWM3CBTW0vc/X4QFwpFvmRUQNRZ38HzeeMAJDvV7fLgt6MkGh7CDvRIPZ8IO1IC0ylYm7jzcvVF7uw1I6i7hN5u9XYKGNrO9vax09jH1PYS0101IlpOSnLMUMmjqEEwlfIBdlCR36rw69pnyMY/ihHpg4mJiK/hnjeIIXHZPAKMCXiO+EgmNTBcNo9itd7V8eTmB35rNON8xvo60TCGsFct7DSaXvT7XP/EeWM/HjoTlAS288aBk1D9q9CDuPjxy1+obX+y8Y5sC1hUuNjvp3B9dEYmoXK9tpPwtwcA/AFJSZieZHyGwgAAAABJRU5ErkJggg==") 8 0,pointer}
+input,textarea{cursor:text}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--arcade);font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--pink)}
+.soc{display:flex;gap:6px;align-items:center}
+.soc a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--ink);text-decoration:none;border:2px solid transparent;transition:color .2s,background-color .2s,border-color .2s}
+.soc a:hover{color:var(--pink);background:var(--pinkbg)}
+.navr{display:flex;align-items:center;gap:18px}
+.navr .burger{order:3}
+@media(max-width:820px){.navr{gap:4px}}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--pink)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer}
+@media(max-width:820px){
+  .burger{display:grid;place-items:center}
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:12px 0;font-size:17px}
+}
+</style>
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html#home">Sinem Altiner<span>.</span></a>
+    <div class="navr">
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul id="menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#contact">Get In Touch</a></li>
+      </ul>
+      <div class="soc"><a href="https://www.instagram.com/sinemaltinerr/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/in/sinemaltiner" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.83-2.84-1.83 0-2.11 1.36-2.11 2.75V21h-4z"/></svg></a></div>
+    </div>
+  </div>
+</nav>
+
+<style>
+.cs-hero{padding:56px 0 64px;background:linear-gradient(var(--bg),var(--alt))}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--mute);font-weight:500;margin-bottom:28px}
+.back:hover{color:var(--pink)}
+.cs-hero h1{font-size:clamp(40px,6vw,76px);margin:14px 0 16px}
+.cs-hero .lede{font-size:clamp(18px,2vw,22px);max-width:46ch;color:var(--mute);margin:0 0 36px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fact{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact b{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-bottom:4px}
+.fact span{font-weight:600;font-size:15px}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot{border:2px dashed var(--line);border-radius:18px;background:var(--card);display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:20px}
+.demo{display:flex;justify-content:center;margin-top:48px}
+.demo video{display:block;height:min(78vh,760px);width:auto;max-width:100%;border-radius:14.8% / 7.2%}
+.cover{display:block;width:100%;height:auto;margin-top:40px;border-radius:18px;background:#6f8a3a}
+</style>
+<header class="cs-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#projects">&larr; Back to all work</a>
+    <span class="tag">Mobile App</span>
+    <h1>Eco-Home</h1>
+    <p class="lede">An app that helps households understand and manage their electricity use.</p>
+    <div class="facts">
+      <div class="fact"><b>My role</b><span>Lead UX/UI Designer, HCI Researcher</span></div>
+      <div class="fact"><b>Team</b><span>5 People</span></div>
+      <div class="fact"><b>Tools</b><span>FigJam, Figma</span></div>
+      <div class="fact"><b>Timeline</b><span>2 Months</span></div>
+    </div>
+    <div class="demo"><video src="ecohome-demo.mp4" poster="ecohome-demo.jpg" width="770" height="1584" autoplay muted loop playsinline aria-label="Screen recording of the Eco-Home app: the home screen with today's cost, devices that are on, and navigation between screens"></video></div>
+  </div>
+</header>
+
+<style>
+.cs section{padding:72px 0;border-top:1px solid var(--line)}
+.cs .row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:48px}
+@media(max-width:820px){.cs .row{grid-template-columns:minmax(0,1fr);gap:16px}}
+.cs h2{font-size:clamp(28px,3.6vw,40px)}
+.cs p{margin:0 0 16px;font-size:17px;max-width:68ch}
+.ph{color:var(--mute);font-style:italic}
+.cs ul{margin:0 0 16px;padding-left:20px;font-size:17px}
+.cs li{margin-bottom:6px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+@media(max-width:700px){.pair,.trio{grid-template-columns:minmax(0,1fr)}}
+.pair .shot{aspect-ratio:4/3}.trio .shot{aspect-ratio:9/16}
+.quote{border-left:4px solid var(--pink);padding:6px 0 6px 18px;margin:20px 0;font-size:19px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+</style>
+<main class="cs">
+  <style>
+  .rs .lead2{font-size:clamp(18px,2vw,21px);color:var(--mute);margin:14px 0 18px;max-width:none}
+  .rs .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+  .rs .chips .tag{font-size:15px;padding:7px 16px}
+  .lbl{font-family:var(--arcade);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px;font-weight:700}
+  .finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:40px}
+  .find,.panel{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:24px 26px}
+  .find .n{font-family:var(--arcade);color:var(--pink);font-size:20px;letter-spacing:.08em;font-weight:700}
+  .find h3{color:var(--brown);font-size:19px;margin:10px 0 6px}
+  .find p{margin:0;font-size:15px;color:var(--mute)}
+  .two2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+  @media(max-width:900px){.finds,.two2{grid-template-columns:minmax(0,1fr)}}
+  .who{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+  .av{width:68px;height:68px;border-radius:14px;background:var(--brown);color:#fff;display:grid;place-items:center;font-family:var(--arcade);font-size:20px;letter-spacing:.08em;flex:none;font-weight:700}
+  .who h3{font-size:24px;margin:0}
+  .who span{color:var(--mute);font-size:14px}
+  .say{border-left:4px solid var(--pink);padding:2px 0 2px 16px;margin:0 0 26px;font-size:18px;font-weight:600;color:var(--brown)}
+  .gfn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  @media(max-width:560px){.gfn{grid-template-columns:minmax(0,1fr)}}
+  .gfn .lbl{color:var(--pink);margin-bottom:10px}
+  .gfn ul{list-style:none;padding:0;margin:0;font-size:15px}
+  .gfn li{position:relative;padding-left:14px;margin-bottom:8px}
+  .gfn li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;background:var(--line)}
+  .panel h3.t{font-size:22px;margin:0 0 22px}
+  .stages,.feels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;gap:4px}
+  .stages b{display:block;font-family:var(--arcade);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+  .stages span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
+  .feels{font-size:13px;font-weight:600;margin-top:2px}
+  .jm{position:relative;margin:10px 0 0}
+  .jm svg{display:block;width:100%;height:auto;overflow:visible}
+  .ax{position:absolute;left:0;font-family:var(--arcade);font-size:10px;letter-spacing:.12em;color:var(--mute);font-weight:700}
+  .opp{background:var(--pinkbg);border-radius:14px;padding:16px 18px;margin-top:22px}
+  .opp .lbl{color:var(--pink);margin-bottom:8px}
+  .opp div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:15px;font-weight:500}
+  @media(max-width:560px){.opp div{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <style>
+  .refl .find p{font-size:15px;line-height:1.6}
+  .next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:var(--pinkbg);border-radius:18px;padding:24px 26px}
+  .next .ic{width:48px;height:48px;border-radius:14px;background:var(--card);color:var(--pink);display:grid;place-items:center}
+  .next h3{margin:0 0 6px;font-size:19px;color:var(--brown)}
+  .next p{margin:0;font-size:16px;line-height:1.6;max-width:none}
+  @media(max-width:560px){.next{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <style>
+  .eh .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  @media(max-width:900px){.eh .tri{grid-template-columns:minmax(0,1fr)}}
+  .eh .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  @media(max-width:760px){.eh .duo{grid-template-columns:minmax(0,1fr)}}
+  .eh .find h3{margin-top:4px}
+  .pitch{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px 22px}
+  .pitch.on{border-color:var(--pink);background:var(--pinkbg)}
+  .pitch .tag{margin-bottom:10px}
+  .pitch h3{margin:0 0 6px;font-size:18px}
+  .pitch p{margin:0;font-size:15px;color:var(--mute);line-height:1.55}
+  .pitch.off .tag{background:var(--alt);color:var(--mute)}
+  .wave b{display:block;font-family:var(--arcade);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:6px}
+  .flows{display:grid;gap:18px}
+  .flow2{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 20px}
+  .flow2 h3{margin:0 0 12px;font-size:18px}
+  .chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .chain span{background:var(--alt);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
+  .chain span.k{background:var(--pinkbg);color:var(--pink)}
+  .chain i{color:var(--pink);font-style:normal;font-weight:700}
+  .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  @media(max-width:900px){.gal{grid-template-columns:minmax(0,1fr)}}
+  .gal a{display:block;cursor:zoom-in}
+  .gal figure{margin:0;background:#f7f4ee;border:2px solid var(--line);border-radius:22px;overflow:hidden}
+  .gal img{display:block;width:100%;height:auto}
+  .gal figcaption{padding:14px 20px 16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+  .gal figcaption b{color:var(--ink);font-size:15px}
+  @media(max-width:700px){.gal .sx{overflow-x:auto}.gal .sx img{width:820px;max-width:none}}
+  .rat{display:grid;gap:18px}
+  .rat .wv{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px 24px}
+  .rat .wv>p.lbl{color:var(--pink);margin-bottom:4px}
+  .rat .wv>h3{margin:0 0 16px;font-size:20px}
+  .rat .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  @media(max-width:860px){.rat .pts{grid-template-columns:minmax(0,1fr)}}
+  .rat .pts div{background:var(--alt);border-radius:14px;padding:14px 16px}
+  .rat .pts b{display:block;font-size:15px;margin-bottom:4px}
+  .rat .pts span{font-size:14px;color:var(--mute);line-height:1.5}
+  </style>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>Overview</h2>
+    <p class="lead2">Eco-Home is an app that connects smart home electrical features directly to your phone. It tracks electricity usage in real time, turns it into an estimated cost, and lets people control lights and appliances remotely, helping them notice their daily habits and cut unnecessary energy use.</p>
+    <div class="duo">
+      <div class="panel"><p class="lbl">Target audience</p><h3 style="margin:4px 0 6px;font-size:19px;color:var(--brown)">Apartment residents in Vancouver</h3><p style="margin:0;font-size:15px;color:var(--mute);line-height:1.55">Particularly students, young adults and renters who want to better understand and manage their electricity bills.</p></div>
+      <div class="panel"><p class="lbl">Our goal</p><h3 style="margin:4px 0 6px;font-size:19px;color:var(--brown)">Control before the bill arrives</h3><p style="margin:0;font-size:15px;color:var(--mute);line-height:1.55">Help people who don't realize how much electricity they use until their bill arrives, giving them more control over spending and encouraging sustainable habits.</p></div>
+    </div>
+  </div></section>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>The problem</h2>
+    <p class="lead2">Energy use is invisible until the bill arrives. Bills show one total, not which appliance or habit caused it. We wanted to connect everyday habits to real costs, in support of UN Sustainable Development Goal 7: Affordable and Clean Energy.</p>
+    <div class="quote" style="border-left:4px solid var(--pink);padding:6px 0 6px 18px;font-size:19px;margin:0 0 28px;max-width:none">How might we visualize electrical cost in a way that is understandable and specific?</div>
+    <p class="lbl">Two sustainability pitches</p>
+    <div class="duo">
+      <div class="pitch on"><span class="tag">Chosen</span><h3>Electricity tracker app</h3><p>Tracks real-time usage, translates it into estimated cost, and lets people control devices remotely.</p></div>
+      <div class="pitch off"><span class="tag">Not pursued</span><h3>Sustainable energy pads</h3><p>Kinetic pads on walking routes that power community facilities and reward TransLink credits.</p></div>
+    </div>
+  </div></section>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>Our process</h2>
+    <p class="lead2">We started with digital brainstorming in FigJam, then affinity mapping to group our ideas into common themes. From there, we grounded every design choice in the three waves of HCI, and used Schön's reflective practice to keep revisiting six guiding "How might we" questions as the design grew.</p>
+    <div class="tri">
+      <div class="find wave"><b>Wave 1 · Perception</b><h3>Perceive, remember, act</h3><p>Gestalt grouping, mental models (Norman), recognition over recall, Fitts's law, Hick–Hyman law.</p></div>
+      <div class="find wave"><b>Wave 2 · Social context</b><h3>Households, not individuals</h3><p>Distributed and collaborative cognition (Hutchins), knowledge in the world vs. in the head.</p></div>
+      <div class="find wave"><b>Wave 3 · Experience</b><h3>How it feels to use</h3><p>Emotional design (Norman) and self-determination theory (Deci &amp; Ryan): autonomy, competence, relatedness.</p></div>
+    </div>
+  </div></section>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>User flows</h2>
+    <p class="lead2">We mapped the two main things people come to Eco-Home to do.</p>
+    <div class="flows">
+      <div class="flow2"><p class="lbl">Flow 1</p><h3>Manage electricity usage</h3>
+        <div class="chain"><span class="k">Open the app</span><i>&rarr;</i><span>Home page</span><i>&rarr;</i><span>Statistics page</span><i>&rarr;</i><span>Explore usage</span><i>&rarr;</i><span>Switch chart view</span><i>&rarr;</i><span>Track saving progress</span><i>&rarr;</i><span>Insights &amp; recommendations</span><i>&rarr;</i><span class="k">Review data</span></div></div>
+      <div class="flow2"><p class="lbl">Flow 2</p><h3>Remote appliance control</h3>
+        <div class="chain"><span class="k">Open the app away from home</span><i>&rarr;</i><span>Home page</span><i>&rarr;</i><span>Search for the device</span><i>&rarr;</i><span>Select it to view details</span><i>&rarr;</i><span>Check power status</span><i>&rarr;</i><span>Power off</span><i>&rarr;</i><span>Confirm</span><i>&rarr;</i><span class="k">Status updates</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>Final design</h2>
+    <p class="lead2">Our final screens follow the user from awareness to action. Home shows today's estimated cost and which devices are on. Search and room pages help users find any device quickly, and Auto-Off lets them schedule it to switch off while seeing how much they'd save. The Usage page breaks down spending by day, week, month or year in charts they can switch.</p>
+    <div class="gal">
+      <figure><div class="sx"><a href="eco-screens-09.webp" target="_blank" rel="noopener"><img src="eco-screens-09.webp" alt="Eco-Home screens: home with today's cost and devices on, browse by room, and a room page listing appliances" width="2107" height="1291" loading="lazy"></a></div><figcaption><b>Awareness</b><span>Home &rarr; Browse by room &rarr; Room details</span></figcaption></figure>
+      <figure><div class="sx"><a href="eco-screens-10.webp" target="_blank" rel="noopener"><img src="eco-screens-10.webp" alt="Eco-Home screens: Auto-Off scheduling with savings estimate, Tips with a saving goal, and Usage charts by day, week, month or year" width="2109" height="1293" loading="lazy"></a></div><figcaption><b>Action &amp; insight</b><span>Auto-Off &rarr; Tips &rarr; Usage</span></figcaption></figure>
+      <figure><div class="sx"><a href="eco-screens-12.webp" target="_blank" rel="noopener"><img src="eco-screens-12.webp" alt="Eco-Home screens: searching for a device by name with suggestions" width="2115" height="1290" loading="lazy"></a></div><figcaption><b>Finding a device</b><span>Search &rarr; Type a name &rarr; Pick a suggestion</span></figcaption></figure>
+      <figure><div class="sx"><a href="eco-screens-13.webp" target="_blank" rel="noopener"><img src="eco-screens-13.webp" alt="Eco-Home screens: hair straightener detail page switched off and on, with its energy use" width="1396" height="1291" loading="lazy"></a></div><figcaption><b>Remote control</b><span>Device off &rarr; Device on</span></figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="rs eh"><div class="wrap">
+    <h2>Design rationale</h2>
+    <p class="lead2">How the three waves of HCI shaped specific design decisions.</p>
+    <div class="rat">
+      <div class="wv"><p class="lbl">Wave 1</p><h3>Human information processing</h3><div class="pts">
+        <div><b>Gestalt principles</b><span>Related room and appliance buttons are grouped, aligned and boxed together so their shared function is clear at a glance.</span></div>
+        <div><b>Affordances &amp; feedback</b><span>Buttons, sliders, hover states and the "Look Closer" link show where to interact, and quick confirmations show the impact of each action.</span></div>
+        <div><b>Recognition &amp; chunking</b><span>Familiar home icons make rooms and appliances instantly recognizable, and information is grouped into small chunks of fewer than seven.</span></div>
+        <div><b>Fitts's law</b><span>Key navigation sits in the bottom half of the screen, where the thumb naturally rests.</span></div>
+        <div><b>Hick–Hyman law</b><span>Auto-Off offers three quick scheduling intervals at the top, so decisions are fast.</span></div>
+      </div></div>
+      <div class="wv"><p class="lbl">Wave 2</p><h3>Distributed cognition</h3><div class="pts">
+        <div><b>External representations</b><span>The usage dashboard compares daily patterns and flags the highest-use day. Users can switch between bars, lines and rooms.</span></div>
+        <div><b>Shared household</b><span>Each appliance shows its owner, location, status and usage, so everyone sees how their devices add up.</span></div>
+        <div><b>Knowledge in the world</b><span>Appliance timers act as something users can directly adjust to manage their electricity use.</span></div>
+      </div></div>
+      <div class="wv"><p class="lbl">Wave 3</p><h3>User experience &amp; close-coupling</h3><div class="pts">
+        <div><b>Decision intelligence</b><span>Following Lorien Pratt's model, the app connects household factors and actions, like an Auto-Off schedule, to outcomes like lower use and monthly savings.</span></div>
+        <div><b>Close-coupling</b><span>As users type an appliance name, search suggestions and room categories respond and guide their next step.</span></div>
+      </div></div>
+    </div>
+  </div></section>
+
+  <section class="rs refl eh"><div class="wrap">
+    <h2>Next steps</h2>
+    <p class="lead2">What we'd do to take Eco-Home further.</p>
+    <div class="finds" style="margin-bottom:0">
+      <div class="find"><div class="n">01</div><h3>Usability &amp; software</h3><p>Interactive prototyping and usability testing, then software development and design refinement.</p></div>
+      <div class="find"><div class="n">02</div><h3>Hardware implementation</h3><p>Connecting the app to existing smart home products, with company engagement and hardware testing.</p></div>
+      <div class="find"><div class="n">03</div><h3>Testing with real households</h3><p>Action research with real households, evaluated through the three waves of HCI with continuous reflection.</p></div>
+    </div>
+  </div></section>
+
+  <style>
+  .more{padding:72px 0 88px}
+  .more .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+  .more .head a{color:var(--pink);font-weight:700;text-decoration:none}
+  .more .head a:hover{text-decoration:underline}
+  .mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  @media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+  .mcard{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+  .mcard:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--pink)}
+  .mcard img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--alt)}
+  .mcard div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .mcard small{color:var(--mute);font-size:13px}
+  .mcard h3{font-size:20px;margin:0}
+  .mcard p{margin:0;font-size:14px;color:var(--mute);line-height:1.5;flex:1}
+  .mcard span{color:var(--pink);font-weight:700;font-size:15px;margin-top:6px}
+  </style>
+  <section class="more"><div class="wrap">
+    <div class="head"><h2>More projects</h2><a href="index.html#projects">&larr; All work</a></div>
+    <div class="mgrid">
+      <a class="mcard" href="citymapper.html"><img src="citymapper-cover.webp" alt="Schedule Planner app screens" loading="lazy"><div><small>Citymapper</small><h3>Schedule Planner</h3><p>A feature that lets Citymapper users plan their day's trips around fixed schedules, not just single routes.</p><span>View project &rarr;</span></div></a>
+      <a class="mcard" href="vammr.html"><img src="vammr-cover.webp" alt="SafeNet app screens" loading="lazy"><div><small>Vancouver Aquarium &amp; VAMMR</small><h3>SafeNet</h3><p>An app that helps fishers avoid at-risk marine mammals by tracking recent sightings and planning safer routes.</p><span>View project &rarr;</span></div></a>
+      <a class="mcard" href="myteller.html"><img src="myteller-cover.webp" alt="My Teller app screens" loading="lazy"><div><small>TD &amp; other banks</small><h3>My Teller</h3><p>A financial planning app that forecasts users' future wealth and teaches them about banking and investment options.</p><span>View project &rarr;</span></div></a>
+
+    </div>
+  </div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 28px;background:var(--alt)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{font-size:18px;margin-bottom:10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--mute);font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:var(--pink)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);font-size:14px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="index.html#home">Sinem Altiner<span>.</span></a><p style="color:var(--mute);margin:10px 0 0;max-width:34ch">UX/UI designer making complex things feel simple.</p></div>
+    <div><h3>Navigate</h3><ul><li><a href="index.html#home">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Get In Touch</a></li></ul></div>
+    <div><h3>What I Do</h3><ul><li>UX Research</li><li>UX/UI Design</li><li>Interaction Design</li><li>Prototyping</li></ul></div>
+    <p class="copy">&copy; 2026 Sinem Altiner</p>
+  </div>
+</footer>
+
+<script>
+{
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); } });
+
+}
+</script>
+</body>
+</html>

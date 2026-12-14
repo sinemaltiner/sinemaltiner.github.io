@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Teller - Sinem Altiner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pixel Purl';src:local('Pixel Purl'),local('PixelPurl'),local('PixelPurl-Regular'),url('PixelPurl.woff2') format('woff2'),url('PixelPurl.ttf') format('truetype'),url('PixelPurl.otf') format('opentype');font-display:swap}
+:root{--arcade:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',system-ui,sans-serif;--pixel:'Pixel Purl','Pixelify Sans',monospace;--sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Inter',system-ui,sans-serif;color-scheme:light;--bg:#fffdfb;--alt:#f6efe9;--card:#fff;--ink:#231c18;--mute:#6f625a;--line:#e8ddd4;--brown:#7a5a44;--pink:#d9577a;--pinkbg:#fde6ec}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);letter-spacing:-.005em;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15}
+h1,h2,.arc{font-family:var(--arcade);font-weight:700;line-height:1.05;letter-spacing:-.025em}
+h3{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .15s,box-shadow .15s}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--pink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+section{padding:88px 0}
+.alt{background:var(--alt)}
+.sec-title{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.sec-sub{color:var(--mute);margin:0 0 40px;max-width:60ch}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;background:var(--pinkbg);color:var(--pink);font-weight:500}
+html{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAgCAYAAAD9oDOIAAADFklEQVR42qWWTVMUVxSGn3O7Uyk/ZshKd1KG+Yb5UgazsVzHnYqmDKA/QstfkfyJYAqFAVega0gWghqoEqpCyCZLl6RSEZi+x0V3z3S3DQxyV1N95773ue97+vQVVWXh2gO1qhiE26u/CKcc0m5N6fUfvue/nX+wH/dZ39zmzur0qYQNKIhwLncJBJrNCvNjU3pKUQFrEWPIVgvYvX3qlfyphLukai3qeWSH85ivv6JRLdJufZmw0WDZhUf3ufD4RzDC+fwgiHClUf4iYiOSkolCpngZe9ChUS3y4ruHekJSheSSYJ9sNY92PKqloRMRm88ptSdslcxwDoBGtdi3sBHpkcVn/MIQx5CtFbB7B9TLORauPdCTkwaeYv2qAMBaBhpFxHWolYaYHZ3QvtJP8xSN2iFkSt+iqlxtVI4UNn1HqgpG+OZKGe14NMu5Q+vY2NT0xReR4LdIl1o7HtnhHM7ZMzSrBZ5f/ZzYxI4bpZLw+AlLABzD+cIgapVWs8LCWDw8Y9KKP6SLBhc+D4JDlWw1j/f/HvXheK8wIqCelzh6JKBU1F6FDDRLfnerl5kPiNODkqhIgjjcNPI4M5JHraXZrDA3OqmuKojj8OGnmZ6PyVVpmyb+IiLowQEikiBNekfSggRp4P3uxp+oKuK6qCqu76nl4pMJAJ84aoFG0WB3YxtxDBubf9HpeCCCkV7R3H3zVNxDX1MJS0tisOI6AHjWcu/tr6keBZ4aPvw8Ewho4uSaUsOCa5xjGkpYQtZ2fVuZfYlajacuQqY8hHY8aiN52q1JPbr1RaaXny1xZ3Vafmu/8idDK6J2BImnv/s2vtnvc68YX/O/+3pIH8rWCn5TqZVSG7cREcQYcAwrsy+59bp3Qxlfm5bl50t+OMb0Gk0wbMdLJx1fm5aVZ4sszyweejNRq+DZoHEHtPUi4pjgvY83FFE9/rMz15rUG/duhmfriv+79TfqWda3drqWAbh9XbgQuhUO7G7uIEZYf7+NEYkJ9k0KMD82pY2RAuK6vPtjC1Xl7punqXb1LQrQbk3pUWLh+AT2b184K3Z19QAAAABJRU5ErkJggg==") 1 1,auto}
+a,button,.btn,label,input[type=submit]{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAeCAYAAAAo5+5WAAAC40lEQVR42q1WTU9TQRQ9Z9qtLvEPiAuNMUaoG61bhBVp0VYoPwKNPwJt+A1SoOGjceHGrXFFIQKNmkIMuAVWfCzpHBfzOu+jH1rDJJN5L3fenXPPvffMoyT0Gh8fz6plhZQhJjcXiUGGpK5zfWRax+WqJOm4XNXao2n12tttmt5HEkNzBZy8X3FvHAyw6Wc8KVfBVAqQAOh6HJPA0OsiJLmXAUe6N/fJB1wfFTH41+6YBKwGBp7+K0hrARLGELXMrNp1n9+q8L8cA8Dx/DJojD/l6YsxDL15BQCoZUpBXolcvbN5+iaPxgCGAXBXHSfvVrw9W5zA0FwBG6MlJSNI9+tIEIBV2CAKOKJbdNXC6cIqssUJ1DKzAoRc3R1g2mHVMrPaGC0p5JjRJgzXgGMJYMpArRbQsgicopZxPsxGpqQn+THk6ovIFsa9IQ4/wo9hWNsMoBvCWuGkXEWuXsHGaEmGAG69ncbx/DIA4MHdYayPzCipetnCeFgqJLLFCVcxQWcaQ8ha78dIwOnCKpgygISb94dBslN0lJwhal21YK2crgSbTX6rwi8rn0ISSTy8f8clT704gUcKOK6zL58DkgPYTp4EnO02PX837t2GMewqpeHC2DmuahREQud4anuJjf1D32WgS0ZPqVS0ShCLth2F1wor4eLnoSsdCc98stSdiqhJSRWM3CBTW0vc/X4QFwpFvmRUQNRZ38HzeeMAJDvV7fLgt6MkGh7CDvRIPZ8IO1IC0ylYm7jzcvVF7uw1I6i7hN5u9XYKGNrO9vax09jH1PYS0101IlpOSnLMUMmjqEEwlfIBdlCR36rw69pnyMY/ihHpg4mJiK/hnjeIIXHZPAKMCXiO+EgmNTBcNo9itd7V8eTmB35rNON8xvo60TCGsFct7DSaXvT7XP/EeWM/HjoTlAS288aBk1D9q9CDuPjxy1+obX+y8Y5sC1hUuNjvp3B9dEYmoXK9tpPwtwcA/AFJSZieZHyGwgAAAABJRU5ErkJggg==") 8 0,pointer}
+input,textarea{cursor:text}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--arcade);font-size:21px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--pink)}
+.soc{display:flex;gap:6px;align-items:center}
+.soc a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--ink);text-decoration:none;border:2px solid transparent;transition:color .2s,background-color .2s,border-color .2s}
+.soc a:hover{color:var(--pink);background:var(--pinkbg)}
+.navr{display:flex;align-items:center;gap:18px}
+.navr .burger{order:3}
+@media(max-width:820px){.navr{gap:4px}}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--pink)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer}
+@media(max-width:820px){
+  .burger{display:grid;place-items:center}
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:12px 0;font-size:17px}
+}
+</style>
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html#home">Sinem Altiner<span>.</span></a>
+    <div class="navr">
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul id="menu">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#contact">Get In Touch</a></li>
+      </ul>
+      <div class="soc"><a href="https://www.instagram.com/sinemaltinerr/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/in/sinemaltiner" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.83-2.84-1.83 0-2.11 1.36-2.11 2.75V21h-4z"/></svg></a></div>
+    </div>
+  </div>
+</nav>
+
+<style>
+.cs-hero{padding:56px 0 64px;background:linear-gradient(var(--bg),var(--alt))}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--mute);font-weight:500;margin-bottom:28px}
+.back:hover{color:var(--pink)}
+.cs-hero h1{font-size:clamp(40px,6vw,76px);margin:14px 0 16px}
+.cs-hero .lede{font-size:clamp(18px,2vw,22px);max-width:46ch;color:var(--mute);margin:0 0 36px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fact{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact b{display:block;font-size:13px;color:var(--mute);font-weight:500;margin-bottom:4px}
+.fact span{font-weight:600;font-size:15px}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot{border:2px dashed var(--line);border-radius:18px;background:var(--card);display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:20px}
+.cover{display:block;width:100%;height:auto;margin-top:40px;border-radius:18px;background:#5880ec}
+.walk{margin-top:36px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px 24px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.walk:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--pink);border-color:var(--pink)}
+.wic{width:52px;height:52px;border-radius:14px;background:var(--pinkbg);color:var(--pink);display:grid;place-items:center}
+.wtx b{display:block;font-size:19px}
+.wtx small{color:var(--mute);font-size:15px}
+.warr{font-size:26px;color:var(--pink);font-weight:700;transition:transform .2s}
+.walk:hover .warr{transform:translateX(4px)}
+.proto{position:relative;display:block;margin-top:8px;border-radius:18px;overflow:hidden;text-decoration:none}
+.proto .cover{margin-top:0;transition:transform .4s}
+.proto:hover .cover{transform:scale(1.02)}
+.pbtn{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;background:#fff;color:#231c18;font-weight:700;font-size:16px;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.2);white-space:nowrap;transition:background-color .2s,color .2s}
+.proto:hover .pbtn{background:var(--pink);color:#fff}
+@media(max-width:560px){.pbtn{font-size:14px;padding:10px 16px;bottom:14px}}
+</style>
+<header class="cs-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#projects">&larr; Back to all work</a>
+    <span class="tag">TD &amp; other banks</span>
+    <h1>My Teller</h1>
+    <p class="lede">A financial planning app that forecasts users' future wealth and teaches them about banking and investment options.</p>
+    <div class="facts">
+      <div class="fact"><b>My role</b><span>Lead UX/UI Designer, UX Researcher</span></div>
+      <div class="fact"><b>Team</b><span>6 People</span></div>
+      <div class="fact"><b>Tools</b><span>Figma, ProtoPie, Framer</span></div>
+      <div class="fact"><b>Timeline</b><span>3 Months</span></div>
+    </div>
+    <a class="walk" href="https://appreciated-item-077146.framer.app/" target="_blank" rel="noopener">
+      <span class="wic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+      <span class="wtx"><b>Full design walkthrough</b><small>See the complete project site, built in Framer</small></span>
+      <span class="warr" aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+</header>
+
+<style>
+.cs section{padding:72px 0;border-top:1px solid var(--line)}
+.cs .row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:48px}
+@media(max-width:820px){.cs .row{grid-template-columns:minmax(0,1fr);gap:16px}}
+.cs h2{font-size:clamp(28px,3.6vw,40px)}
+.cs p{margin:0 0 16px;font-size:17px;max-width:68ch}
+.ph{color:var(--mute);font-style:italic}
+.cs ul{margin:0 0 16px;padding-left:20px;font-size:17px}
+.cs li{margin-bottom:6px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+@media(max-width:700px){.pair,.trio{grid-template-columns:minmax(0,1fr)}}
+.pair .shot{aspect-ratio:4/3}.trio .shot{aspect-ratio:9/16}
+.quote{border-left:4px solid var(--pink);padding:6px 0 6px 18px;margin:20px 0;font-size:19px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+</style>
+<main class="cs">
+  <style>
+  .rs .lead2{font-size:clamp(18px,2vw,21px);color:var(--mute);margin:14px 0 18px;max-width:none}
+  .rs .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+  .rs .chips .tag{font-size:15px;padding:7px 16px}
+  .lbl{font-family:var(--arcade);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px;font-weight:700}
+  .finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:40px}
+  .find,.panel{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:24px 26px}
+  .find .n{font-family:var(--arcade);color:var(--pink);font-size:20px;letter-spacing:.08em;font-weight:700}
+  .find h3{color:var(--brown);font-size:19px;margin:10px 0 6px}
+  .find p{margin:0;font-size:15px;color:var(--mute)}
+  .two2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+  @media(max-width:900px){.finds,.two2{grid-template-columns:minmax(0,1fr)}}
+  .who{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+  .av{width:68px;height:68px;border-radius:14px;background:var(--brown);color:#fff;display:grid;place-items:center;font-family:var(--arcade);font-size:20px;letter-spacing:.08em;flex:none;font-weight:700}
+  .who h3{font-size:24px;margin:0}
+  .who span{color:var(--mute);font-size:14px}
+  .say{border-left:4px solid var(--pink);padding:2px 0 2px 16px;margin:0 0 26px;font-size:18px;font-weight:600;color:var(--brown)}
+  .gfn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  @media(max-width:560px){.gfn{grid-template-columns:minmax(0,1fr)}}
+  .gfn .lbl{color:var(--pink);margin-bottom:10px}
+  .gfn ul{list-style:none;padding:0;margin:0;font-size:15px}
+  .gfn li{position:relative;padding-left:14px;margin-bottom:8px}
+  .gfn li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;background:var(--line)}
+  .panel h3.t{font-size:22px;margin:0 0 22px}
+  .stages,.feels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;gap:4px}
+  .stages b{display:block;font-family:var(--arcade);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+  .stages span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
+  .feels{font-size:13px;font-weight:600;margin-top:2px}
+  .jm{position:relative;margin:10px 0 0}
+  .jm svg{display:block;width:100%;height:auto;overflow:visible}
+  .ax{position:absolute;left:0;font-family:var(--arcade);font-size:10px;letter-spacing:.12em;color:var(--mute);font-weight:700}
+  .opp{background:var(--pinkbg);border-radius:14px;padding:16px 18px;margin-top:22px}
+  .opp .lbl{color:var(--pink);margin-bottom:8px}
+  .opp div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:15px;font-weight:500}
+  @media(max-width:560px){.opp div{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <style>
+  .refl .find p{font-size:15px;line-height:1.6}
+  .next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:var(--pinkbg);border-radius:18px;padding:24px 26px}
+  .next .ic{width:48px;height:48px;border-radius:14px;background:var(--card);color:var(--pink);display:grid;place-items:center}
+  .next h3{margin:0 0 6px;font-size:19px;color:var(--brown)}
+  .next p{margin:0;font-size:16px;line-height:1.6;max-width:none}
+  @media(max-width:560px){.next{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <style>
+  .aud{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+  @media(max-width:700px){.aud{grid-template-columns:minmax(0,1fr)}}
+  .aud .panel h3{font-size:19px;margin:6px 0 6px;color:var(--brown)}
+  .aud .panel p{margin:0;font-size:15px;color:var(--mute);line-height:1.55}
+  .two3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:28px}
+  @media(max-width:800px){.two3{grid-template-columns:minmax(0,1fr)}}
+  .two3 .panel ul{margin:0;padding-left:18px;font-size:15px;line-height:1.6}
+  .two3 .panel li{margin-bottom:6px}
+  .steps{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 0}
+  .steps span{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:600;font-size:15px}
+  .steps i{color:var(--pink);font-style:normal;font-weight:700}
+  .areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  @media(max-width:900px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:520px){.areas{grid-template-columns:minmax(0,1fr)}}
+  .areas .find h3{margin-top:6px}
+  .scores{display:grid;gap:14px;margin:6px 0 0}
+  .sc{display:grid;grid-template-columns:170px minmax(0,1fr) 44px;gap:14px;align-items:center;font-size:15px}
+  .sc .bar{height:14px;background:var(--alt);border-radius:99px;overflow:hidden}
+  .sc .bar b{display:block;height:100%;background:var(--pink);border-radius:99px}
+  .sc .bar.low b{background:#e0a04a}
+  .sc em{font-style:normal;font-weight:700;text-align:right}
+  @media(max-width:560px){.sc{grid-template-columns:minmax(0,1fr) 40px}.sc .bar{grid-column:1/-1;order:3}}
+  .qs{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .qs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px}
+  .ans{font-weight:700;font-size:13px;padding:4px 12px;border-radius:99px;white-space:nowrap}
+  .ans.y{background:#e3f1e4;color:#2f6b3a}.ans.p{background:#fbeed9;color:#9a5d12}.ans.n{background:var(--pinkbg);color:var(--pink)}
+  .qs small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+  </style>
+
+  <section class="rs"><div class="wrap">
+    <h2>Overview</h2>
+    <p class="lead2">Many Canadians lack confidence in their financial knowledge, and getting advice is slow: bank visits often mean booking an appointment and coming back another day. My Teller gives people reliable financial guidance in real time, combining planning, learning and financial context in one mobile app.</p>
+    <div class="aud">
+      <div class="panel"><p class="lbl">Primary audience</p><h3>College students</h3><p>Not yet familiar with banking products or investing, and saving from part-time jobs.</p></div>
+      <div class="panel"><p class="lbl">Secondary audience</p><h3>Newcomers to Canada</h3><p>Often unfamiliar with TFSAs, RRSPs, FHSAs and how credit history works.</p></div>
+    </div>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>The problem</h2>
+    <p class="lead2">Getting financial advice is slow and intimidating, especially for students and newcomers. Instead of waiting for a bank appointment, people turn to family and AI tools, where the accuracy of the advice varies.</p>
+    <div class="quote" style="border-left:4px solid var(--pink);padding:6px 0 6px 18px;font-size:19px;max-width:none">How might we give Canadians reliable financial guidance in real time, without needing a bank appointment?</div>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>Research</h2>
+    <p class="lead2">We talked to the people who need financial help and the people who give it.</p>
+    <div class="chips"><span class="tag">20+ young adults, ages 18–27</span><span class="tag">TD personal banking associate interview</span><span class="tag">Competitor analysis</span></div>
+    <p class="lbl">Key findings</p>
+    <div class="two3">
+      <div class="panel"><p class="lbl" style="color:var(--pink)">What customers told us</p><ul><li>Booking appointments is inconvenient.</li><li>There's too much information to make sense of.</li><li>They have real gaps in financial knowledge.</li></ul></div>
+      <div class="panel"><p class="lbl" style="color:var(--pink)">What bank staff told us</p><ul><li>Customers face long waits for help.</li><li>Customers rely on tellers to explain products.</li><li>Many keep money in savings because they're unsure how to invest.</li></ul></div>
+    </div>
+    <div class="two2">
+      <div class="panel">
+        <p class="lbl">Persona</p>
+        <div class="who"><div class="av">HR</div><div><h3>Hayley Richardson</h3><span>19 · College student · New to banking</span></div></div>
+        <p class="say">"I want to start saving now, I just don't know where to begin."</p>
+        <div class="gfn">
+          <div><p class="lbl">Goals</p><ul><li>Build a stable future early</li><li>Understand financial terms</li></ul></div>
+          <div><p class="lbl">Motivations</p><ul><li>Saving her part-time pay</li><li>Loves learning fast</li></ul></div>
+          <div><p class="lbl">Needs</p><ul><li>Plain-language guidance</li><li>See where her money goes</li></ul></div>
+        </div>
+      </div>
+      <div class="panel">
+        <p class="lbl">Journey map</p>
+        <h3 class="t">Hayley's journey through My Teller</h3>
+        <div class="stages">
+          <div><b>Sign up</b><span>Creates account</span></div>
+          <div><b>Onboarding</b><span>Shares her situation</span></div>
+          <div><b>Set a goal</b><span>Adds first goal</span></div>
+          <div><b>My Teller</b><span>Sees her trajectory</span></div>
+          <div><b>My Learning</b><span>Learns with cards</span></div>
+        </div>
+        <div class="jm">
+          <span class="ax" style="top:0">CONFIDENT</span>
+          <span class="ax" style="bottom:0">UNSURE</span>
+          <svg viewBox="0 0 500 120" role="img" aria-label="Emotion line rising from curious at sign up, to interested, excited, hopeful, and confident by the end">
+            <line x1="0" y1="60" x2="500" y2="60" stroke="currentColor" stroke-opacity=".22" stroke-dasharray="5 5"/>
+            <path d="M50,92 C100,92 100,80 150,80 C200,80 200,52 250,52 C300,52 300,32 350,32 C400,32 400,26 450,26" fill="none" stroke="#c0587a" stroke-width="3.5" stroke-linecap="round"/>
+            <g fill="var(--card)" stroke="#c0587a" stroke-width="3.5">
+              <circle cx="50" cy="92" r="8"/><circle cx="150" cy="80" r="8"/><circle cx="250" cy="52" r="8"/><circle cx="350" cy="32" r="8"/><circle cx="450" cy="26" r="8"/>
+            </g>
+          </svg>
+        </div>
+        <div class="feels"><div>Curious</div><div>Interested</div><div>Excited</div><div>Hopeful</div><div>Confident</div></div>
+        <div class="opp"><p class="lbl">Design opportunities</p><div><span>Visual wealth forecasts</span><span>Bite-sized learning</span><span>Personalized advice</span></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>Ideation &amp; wireframes</h2>
+    <p class="lead2">We listed Hayley's needs, split them into primary and secondary features, and mapped her path from signing up to setting her first goal.</p>
+    <p class="lbl">Key screens</p>
+    <div class="steps"><span>Onboarding</span><i>&rarr;</i><span>Home</span><i>&rarr;</i><span>Set goal</span><i>&rarr;</i><span>My account</span><i>&rarr;</i><span>Wish list</span></div>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>Final design</h2>
+    <p class="lead2">The final app is built around four things people told us they needed.</p>
+    <div class="areas">
+      <div class="find"><div class="n">01</div><h3>Understand</h3><p>Product recommendations that compare accounts and rates across banks, from high-interest savings and GICs to TFSAs, FHSAs and RRSPs.</p></div>
+      <div class="find"><div class="n">02</div><h3>Plan</h3><p>Goal-based savings plans that estimate how long a goal will take, based on a share of each paycheque.</p></div>
+      <div class="find"><div class="n">03</div><h3>Visualize</h3><p>A wealth trajectory that projects future savings and updates as the user's data and products change.</p></div>
+      <div class="find"><div class="n">04</div><h3>Learn</h3><p>Reminders, saving tips and on-demand guidance, without waiting for a bank appointment.</p></div>
+    </div>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>Usability testing</h2>
+    <p class="lead2">We tested with six young adults for 25–35 minutes each, using Figma and ProtoPie prototypes on mobile.</p>
+    <div class="two3" style="align-items:start">
+      <div class="panel"><p class="lbl">Average scores, out of 5</p>
+        <div class="scores">
+          <div class="sc"><span>Content &amp; usefulness</span><div class="bar"><b style="width:86%"></b></div><em>4.3</em></div>
+          <div class="sc"><span>UI design</span><div class="bar"><b style="width:82%"></b></div><em>4.1</em></div>
+          <div class="sc"><span>Overall</span><div class="bar"><b style="width:70%"></b></div><em>3.5</em></div>
+          <div class="sc"><span>Usability</span><div class="bar low"><b style="width:58%"></b></div><em>2.9</em></div>
+        </div>
+      </div>
+      <div class="panel"><p class="lbl">What we asked</p>
+        <ul class="qs">
+          <li><span>Can users onboard and set a goal?</span><span class="ans y">Yes</span></li>
+          <li><span>Can they navigate without guidance?</span><span class="ans p">Partly</span></li>
+          <li><span>Do they understand the app's purpose?</span><span class="ans p">Partly</span></li>
+          <li><span>Do controls work consistently?<small>All six participants hit control problems.</small></span><span class="ans n">No</span></li>
+          <li><span>Does any feature cause frustration?<small>Mostly taps leading nowhere, and the wish list broke for two people.</small></span><span class="ans n">Yes</span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin:0;font-size:16px;max-width:none">People liked the content and the look, but usability scored lowest. We grouped every issue by its cause and fixed them in priority order.</p>
+  </div></section>
+
+  <section class="rs"><div class="wrap">
+    <h2>Try the prototype</h2>
+    <p class="lead2">Click through the interactive prototype in Figma.</p>
+    <a class="proto" href="https://www.figma.com/proto/wiNsXhCHFu37TCTvylhpZK/Interface-Designs?content-scaling=fixed&amp;kind=proto&amp;node-id=3696-32085&amp;page-id=3676%3A20962&amp;scaling=scale-down&amp;starting-point-node-id=3696%3A32085&amp;t=JttOM6YPgcxY6ndW-1" target="_blank" rel="noopener" aria-label="Open the My Teller clickable prototype in Figma (opens in a new tab)">
+      <img class="cover pimg" src="myteller-cover.webp" alt="Two iPhone screens of My Teller: a welcome screen reading Understand your money, and a home screen with savings goals and a wealth trajectory chart" width="1562" height="812">
+      <span class="pbtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Try the clickable prototype</span>
+    </a>
+  </div></section>
+
+  <section class="rs refl"><div class="wrap">
+    <h2>Reflection</h2>
+    <p class="lead2">What this project taught me.</p>
+    <div class="next" style="background:var(--pinkbg)">
+      <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
+      <div><h3>Clarity is what makes information useful</h3><p>My Teller taught me that helping people with money isn't about giving them more information. It's about making that information clear enough to act on. Users didn't need every banking product explained. They needed to see how one decision today could shape their future. That changed how I approach design: I now start by asking what the user needs to understand to feel confident, then design everything around that moment.</p></div>
+    </div>
+  </div></section>
+
+  <style>
+  .more{padding:72px 0 88px}
+  .more .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+  .more .head a{color:var(--pink);font-weight:700;text-decoration:none}
+  .more .head a:hover{text-decoration:underline}
+  .mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  @media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+  .mcard{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+  .mcard:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--pink)}
+  .mcard img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--alt)}
+  .mcard div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .mcard small{color:var(--mute);font-size:13px}
+  .mcard h3{font-size:20px;margin:0}
+  .mcard p{margin:0;font-size:14px;color:var(--mute);line-height:1.5;flex:1}
+  .mcard span{color:var(--pink);font-weight:700;font-size:15px;margin-top:6px}
+  </style>
+  <section class="more"><div class="wrap">
+    <div class="head"><h2>More projects</h2><a href="index.html#projects">&larr; All work</a></div>
+    <div class="mgrid">
+      <a class="mcard" href="citymapper.html"><img src="citymapper-cover.webp" alt="Schedule Planner app screens" loading="lazy"><div><small>Citymapper</small><h3>Schedule Planner</h3><p>A feature that lets Citymapper users plan their day's trips around fixed schedules, not just single routes.</p><span>View project &rarr;</span></div></a>
+      <a class="mcard" href="vammr.html"><img src="vammr-cover.webp" alt="SafeNet app screens" loading="lazy"><div><small>Vancouver Aquarium &amp; VAMMR</small><h3>SafeNet</h3><p>An app that helps fishers avoid at-risk marine mammals by tracking recent sightings and planning safer routes.</p><span>View project &rarr;</span></div></a>
+
+      <a class="mcard" href="ecohome.html"><img src="ecohome-cover.webp" alt="Eco-Home app screens" loading="lazy"><div><small>Mobile App</small><h3>Eco-Home</h3><p>An app that helps households understand and manage their electricity use.</p><span>View project &rarr;</span></div></a>
+    </div>
+  </div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 28px;background:var(--alt)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{font-size:18px;margin-bottom:10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--mute);font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:var(--pink)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);font-size:14px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="index.html#home">Sinem Altiner<span>.</span></a><p style="color:var(--mute);margin:10px 0 0;max-width:34ch">UX/UI designer making complex things feel simple.</p></div>
+    <div><h3>Navigate</h3><ul><li><a href="index.html#home">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Get In Touch</a></li></ul></div>
+    <div><h3>What I Do</h3><ul><li>UX Research</li><li>UX/UI Design</li><li>Interaction Design</li><li>Prototyping</li></ul></div>
+    <p class="copy">&copy; 2026 Sinem Altiner</p>
+  </div>
+</footer>
+
+<script>
+{
+  const menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); } });
+
+}
+</script>
+</body>
+</html>
