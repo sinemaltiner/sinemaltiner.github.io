@@ -393,6 +393,26 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--mu
 footer a{text-decoration:none}footer a:hover{color:var(--pink)}
 .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;color:var(--mute);font-size:14px}
 @media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+/* responsive safety (all devices) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:break-word;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.logo{white-space:nowrap}
+.nav .wrap{gap:12px}
+.roles{white-space:nowrap}
+@media(max-width:480px){
+  .cs-hero .back{display:flex;width:max-content;margin-bottom:14px}
+  .fact{padding:14px}
+  .fact span{font-size:14px}
+}
+@media(max-width:380px){
+  .logo{font-size:18px}
+  .soc{gap:2px}
+  h1{overflow-wrap:normal}
+  .hero h1{font-size:15.5vw}
+  .roles{font-size:20px}
+  .facts{gap:10px}
+}
+@media(max-width:320px){.facts{grid-template-columns:1fr}}
 </style>
 <footer>
   <div class="wrap">
